@@ -18,7 +18,7 @@ products.get("/", async (_req, res) => {
   // SELECT * FROM products ORDER BY id ASC
   res.json(await prisma.product.findMany({ 
     orderBy: { id: "asc" } 
-}));
+  }));
 });
 
 products.get("/:id", async (req, res) => {
